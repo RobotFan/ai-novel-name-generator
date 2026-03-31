@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小说主角取名器</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-feather-alt"></i> 小说主角取名器</h1>
+            <p class="subtitle">输入主角信息，AI为您生成富有深意的名字</p>
+        </header>
+
+        <main>
+            <!--输入区域-->>
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="surname"><i class="fas fa-user-tag"></i> 姓氏*</label>
+                        <input type="text" id="surname" placeholder="请输入主角姓氏"maxlength="4">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="gender"><i class="fas fa-venus-mars"></i>性别</label>
+                        <select id="gender">
+                            <option value="">不限</option>
+                            <option value="男性">男</option>
+                            <option value="女性">女</option>
+                            <option value="其他">其他</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="personality"><i class="fas fa-brain"></i> 性格特点</label>
+                        <textarea id="personality" rows="3" placeholder="请输入主角的性格特点,如：高冷孤傲、傲娇暗黑、阳光开朗等，多个特点请用逗号分隔"></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="count"><i class="fas fa-list-ol"></i> 生成数量</label>
+                       <select id="count">
+                            <option value="5">5个</option>
+                            <option value="10">10个</option>
+                            <option value="15">15个</option>
+                        </select>
+                    </div>
+
+                    <button id="generateBtn" class="generate-btn">
+                        <i class="fas fa-magic"></i> 生成名字
+                    </button>
+                </div>
+            
+            <!--结果展示区域-->
+            <div class="result-section">
+                <h2><i class="fas fa-list"></i> 生成结果</h2>
+                <div class="loading hidden" id="loading">
+                    <div class="spinner"></div>
+                    <p>AI正在创作，请稍候…</p>
+                </div>
+
+                <div class="results-container" id="resultsContainer">
+                    <!-- 结果将在这里动态显示 -->
+                </div>
+            </div>
+
+            <!-- 使用提示 -->
+             <div class="tips">
+                <h3><i class="fas fa-lightbulb"></i> 使用提示</h3>
+                <ul>
+                    <li>姓氏可输入单姓（如：顾）或复姓（如：欧阳）</li>
+                    <li>性格描述越详细，生成的名字越贴合角色</li>
+                    <li>点击名字卡片可查看详细寓意</li>
+                    <li>所有名字均由DeepSeek AI生成</li>
+                </ul>
+             </div>
+        </main>
+        <footer>
+            <p> Powered by DeepSeek AI | 专为小说创作者设计</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
